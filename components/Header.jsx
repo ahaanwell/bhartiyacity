@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import BrandLogo from "@/components/BrandLogo";
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 
 const navItems = [
   { label: "Home", href: "/" },
@@ -29,46 +31,19 @@ function PhoneIcon() {
   );
 }
 
-function BrandMark() {
-  return (
-    <div className="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 66 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path
-          d="M12 7h37.5c4.2 0 7.5 3.3 7.5 7.5v5.2H19.5c-4.2 0-7.5-3.3-7.5-7.5V7Z"
-          fill="#151515"
-        />
-        <path
-          d="M54 41H16.5C12.3 41 9 37.7 9 33.5v-5.2h37.5c4.2 0 7.5 3.3 7.5 7.5V41Z"
-          fill="#151515"
-        />
-        <path
-          d="M23 19.7h21.5c4.2 0 7.5 3.3 7.5 7.5v1.1H30.5c-4.2 0-7.5-3.3-7.5-7.5v-1.1Z"
-          fill="#C63A3A"
-        />
-        <path
-          d="M9 13.5v11.8c0 4.2 3.3 7.5 7.5 7.5H31l-6.8-6.8H16.5v-5.2h18.2l-6.8-6.8H9v-.5Z"
-          fill="#C63A3A"
-        />
-      </svg>
-    </div>
-  );
-}
-
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <header className="site-header">
       <div className="header-inner">
-        <Link className="brand" href="/" aria-label="Bhartiya City Nikoo Homes home">
-          <BrandMark />
-          <span className="brand-copy">
-            <span className="brand-name">
-              BHARTIYA <strong>CITY</strong>
-            </span>
-            <span className="brand-subtitle">NIKOO HOMES</span>
-          </span>
-        </Link>
+        <BrandLogo
+          ariaLabel="Bhartiya City Nikoo Homes home"
+          className="brand"
+          preload
+        >
+          
+        </BrandLogo>
 
         <button
           className="menu-toggle cursor-pointer"
@@ -95,9 +70,9 @@ export default function Header() {
           ))}
 
           <div className="mobile-actions">
-            <a className="phone-link" href="tel:+918111811710">
+            <a className="phone-link" href={`tel:${CONTACT_PHONE}`}>
               <PhoneIcon />
-              <span>+91 8111 811 710</span>
+              <span>{CONTACT_PHONE_DISPLAY}</span>
             </a>
             <Link className="enquiry-button" href="/contact" onClick={() => setMenuOpen(false)}>
               Quick Enquiry
@@ -106,9 +81,9 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
-          <a className="phone-link" href="tel:+918111811710">
+          <a className="phone-link" href={`tel:${CONTACT_PHONE}`}>
             <PhoneIcon />
-            <span>+91 8111 811 710</span>
+            <span>{CONTACT_PHONE_DISPLAY}</span>
           </a>
           <Link className="enquiry-button" href="/contact">
             Quick Enquiry

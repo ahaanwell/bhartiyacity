@@ -6,7 +6,7 @@ const projects = [
     name: "Nikoo Homes 11",
     location: "Bhartiya City, North Bangalore",
     image: "/banner3.webp",
-    href: "/projects/nikoohomes11",
+    href: "#",
     status: "Project Overview",
     configurations: "Contact for details",
     price: "Enquire for price",

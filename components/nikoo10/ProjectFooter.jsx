@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import {
   CONTACT_PHONE,
   CONTACT_PHONE_DISPLAY,
@@ -22,18 +23,17 @@ export default function ProjectFooter() {
     <footer className="bg-[#202326] text-white">
       <div className="mx-auto grid max-w-[1120px] grid-cols-1 gap-9 px-4 py-11 sm:px-6 sm:py-12 md:grid-cols-2 lg:grid-cols-[1.2fr_1fr_0.9fr] lg:gap-12 lg:px-8">
         <div>
-          <Link
-            aria-label="Bhartiya City Nikoo Homes 10"
-            className="inline-flex flex-col"
-            href={PROJECT_PATH}
-          >
-            <span className="text-xl font-extrabold tracking-tight text-white">
-              BHARTIYA <span className="text-[#e35a62]">CITY</span>
-            </span>
-            <span className="mt-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
+          <div className="flex w-fit flex-col items-start">
+            <BrandLogo
+              ariaLabel="Bhartiya City Nikoo Homes 10"
+              className="inline-flex rounded bg-white p-1.5"
+              href={PROJECT_PATH}
+              imageClassName="h-10 w-auto object-contain"
+            />
+            <span className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
               Nikoo Homes 10
             </span>
-          </Link>
+          </div>
           <p className="mt-4 max-w-[360px] text-sm leading-6 text-white/70">
             Explore Nikoo Homes 10, a new-launch apartment project at Bhartiya
             City in Thanisandra, North Bengaluru.

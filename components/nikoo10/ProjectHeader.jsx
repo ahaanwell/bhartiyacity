@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import BrandLogo from "@/components/BrandLogo";
 import { ProjectLeadButton } from "@/components/nikoo10/ProjectLeadModalProvider";
 import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 import { PROJECT_PATH } from "@/lib/seo";
@@ -59,20 +59,12 @@ export default function ProjectHeader() {
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
       <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <Link
-          aria-label="Bhartiya City Nikoo Homes 10"
+        <BrandLogo
+          ariaLabel="Bhartiya City Nikoo Homes 10"
           className="flex shrink-0 items-center gap-3"
           href={PROJECT_PATH}
-        >
-          <Image
-            alt="Bhartiya City"
-            className="h-11 w-auto object-contain"
-            height={52}
-            priority
-            src="/logo.webp"
-            width={146}
-          />
-        </Link>
+          preload
+        />
 
         <ProjectNavigation />
 

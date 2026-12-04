@@ -1,5 +1,7 @@
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 import { NIKOO_HOMES_9_PATH } from "@/lib/seo";
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 
 const navigationLinks = [
   { label: "Home", href: "/" },
@@ -28,18 +30,16 @@ export default async function Footer() {
     <footer className="bg-[#202326] text-white">
       <div className="mx-auto grid max-w-[1320px] grid-cols-1 gap-10 px-4 py-12 sm:px-6 sm:py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_0.9fr_1fr] lg:gap-12 lg:px-10">
         <div>
-          <Link
-            href="/"
-            className="inline-flex flex-col"
-            aria-label="Bhartiya City Nikoo Homes home"
-          >
-            <span className="text-xl font-extrabold tracking-tight text-white">
-              BHARTIYA <span className="text-[#e35a62]">CITY</span>
-            </span>
-            <span className="mt-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
+          <div className="flex w-fit flex-col items-start">
+            <BrandLogo
+              ariaLabel="Bhartiya City Nikoo Homes home"
+              className="inline-flex rounded bg-white p-1.5"
+              imageClassName="h-10 w-auto object-contain"
+            />
+            <span className="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
               Nikoo Homes
             </span>
-          </Link>
+          </div>
           <p className="mt-5 max-w-[340px] text-sm leading-6 text-white/70">
             Explore Nikoo Homes residences at Bhartiya City, North Bangalore.
             Find project information and connect with our team for assistance.
@@ -84,10 +84,10 @@ export default async function Footer() {
             Have questions about a Nikoo Homes project? Speak with our team.
           </p>
           <a
-            href="tel:+918111811710"
+            href={`tel:${CONTACT_PHONE}`}
             className="mt-4 inline-flex min-h-11 items-center justify-center bg-[#c72f37] px-5 text-sm font-bold text-white transition-colors hover:bg-[#9e202b]"
           >
-            +91 8111 811 710
+            {CONTACT_PHONE_DISPLAY}
           </a>
           <Link
             href="/contact"

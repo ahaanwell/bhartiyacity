@@ -1,5 +1,6 @@
 import { Poppins } from "next/font/google";
 import "./globals.css";
+import { CONTACT_PHONE } from "@/lib/contactInfo";
 import {
   ORGANIZATION_ID,
   SITE_NAME,
@@ -90,7 +91,7 @@ const siteStructuredData = {
       },
       contactPoint: {
         "@type": "ContactPoint",
-        telephone: "+91-8111-811-710",
+        telephone: CONTACT_PHONE,
         contactType: "sales enquiries",
         areaServed: "IN",
         availableLanguage: "English",

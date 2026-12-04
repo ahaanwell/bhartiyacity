@@ -59,7 +59,7 @@ export default function LeadModal({
     const { name, email, number, countryCode } = leadData;
 
     try {
-      const res = await fetch("/api/send-lead", {
+      const res = await fetch("/api/leads", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

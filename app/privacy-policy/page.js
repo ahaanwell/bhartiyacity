@@ -1,5 +1,6 @@
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
+import { CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 import {
   createPageMetadata,
   ORGANIZATION_ID,
@@ -98,7 +99,7 @@ const sections = [
   {
     title: "Your choices and questions",
     paragraphs: [
-      "You may contact us to ask about, correct or request deletion of information you have submitted, subject to applicable law. To make a request or ask a privacy question, call +91 8111 811 710.",
+      `You may contact us to ask about, correct or request deletion of information you have submitted, subject to applicable law. To make a request or ask a privacy question, call ${CONTACT_PHONE_DISPLAY}.`,
     ],
   },
   {

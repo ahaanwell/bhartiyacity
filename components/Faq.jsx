@@ -1,4 +1,5 @@
 import { serializeJsonLd } from "@/lib/seo";
+import { CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 
 const faqs = [
   {
@@ -113,10 +114,10 @@ export default function Faq() {
               for Nikoo Homes.
             </p>
             <a
-              href="tel:+918111811710"
+              href={`tel:${CONTACT_PHONE}`}
               className="mt-6 flex min-h-12 items-center justify-center border border-white px-4 text-sm font-bold text-white transition-colors hover:bg-white hover:!text-[#c72f37]"
             >
-              Call +91 8111 811 710
+              Call {CONTACT_PHONE_DISPLAY}
             </a>
           </aside>
         </div>

@@ -1,5 +1,6 @@
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
+import { CONTACT_PHONE_DISPLAY } from "@/lib/contactInfo";
 import {
   createPageMetadata,
   ORGANIZATION_ID,
@@ -98,7 +99,7 @@ const sections = [
     title: "Limitation and contact",
     paragraphs: [
       "To the extent permitted by applicable law, the website operator is not responsible for losses arising from reliance on information that is incomplete, outdated or inaccurate. This disclaimer does not limit rights that cannot legally be excluded.",
-      "For questions about information on this website, contact the team at +91 8111 811 710.",
+      `For questions about information on this website, contact the team at ${CONTACT_PHONE_DISPLAY}.`,
     ],
   },
 ];

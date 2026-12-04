@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CONTACT_PHONE } from "@/lib/contactInfo";
 
 export default function Hero() {
   return (
@@ -34,7 +35,7 @@ export default function Hero() {
                 Explore Projects →
               </Link>
             <a
-              href="tel:+918111811710"
+              href={`tel:${CONTACT_PHONE}`}
               className="flex min-h-12 min-w-[150px] items-center justify-center border border-[#c72f37] px-5 text-sm font-bold text-[#c72f37] transition-colors hover:text-[#9e202b] hover:text-white"
               style={{ color: "#c72f37" }}
             >
