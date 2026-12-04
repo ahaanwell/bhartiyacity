@@ -1,15 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
+import { NIKOO_HOMES_11_PATH } from "@/lib/seo";
 
 const projects = [
   {
     name: "Nikoo Homes 11",
     location: "Bhartiya City, North Bangalore",
-    image: "/banner3.webp",
-    href: "#",
-    status: "Project Overview",
-    configurations: "Contact for details",
-    price: "Enquire for price",
+    image: "/nikoohomes11/banner/nikoohomes11.webp",
+    href: NIKOO_HOMES_11_PATH,
+    status: "New Launch",
+    configurations: "Studio, 1, 2, 3, 3.5, 4 & 4.5 BHK",
+    price: "₹1.45 Cr* onwards",
   },
   {
     name: "Nikoo Homes 10",

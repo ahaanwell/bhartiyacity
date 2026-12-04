@@ -1,0 +1,24 @@
+# Bhartiya City Nikoo Homes
+
+> Official project information for Nikoo Homes residences at Bhartiya City and related locations in Bengaluru, India.
+
+This website provides project overviews, apartment configurations, pricing information, amenities, location details, floor plans, master plans, galleries, and enquiry options. Project details, prices, and availability may change; consult the relevant project page and contact the project team for current information.
+
+## Project pages
+
+- [Nikoo Homes 10](https://www.bhartiyacitynikoohome.in/projects/nikoohomes10): Project information for Nikoo Homes 10 in Thanisandra, Bengaluru, including Studio to 4.5 BHK options.
+- [Nikoo Homes 11](https://www.bhartiyacitynikoohome.in/projects/nikoohomes11): Project information for Nikoo Homes 11 at Bhartiya City, Thanisandra, including Studio to 4.5 BHK options.
+- [Nikoo Homes 9](https://www.bhartiyacitynikoohome.in/projects/nikoohomes9): Project information for Nikoo Homes 9 in KIADB, Bagalur, including Studio, 1, 2, and 3 BHK apartments and Loft options.
+
+## Site pages
+
+- [Home](https://www.bhartiyacitynikoohome.in/): Overview of Nikoo Homes projects and links to project information.
+- [Privacy policy](https://www.bhartiyacitynikoohome.in/privacy-policy): Information about privacy and personal data.
+- [Disclaimer](https://www.bhartiyacitynikoohome.in/disclaimer): Project information and related disclaimers.
+- [Sitemap](https://www.bhartiyacitynikoohome.in/sitemap.xml): Discoverable public pages.
+
+## Guidance
+
+- Use the individual project pages as the source for project-specific details.
+- Treat prices, availability, plans, and specifications as subject to change.
+- Do not infer that information for one Nikoo Homes project applies to another.

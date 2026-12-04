@@ -13,8 +13,8 @@ const navigationLinks = [
 ];
 
 const projectLinks = [
-  { label: "Nikoo Homes 11", href: "/projects/nikoo-homes-11" },
-  { label: "Nikoo Homes 10", href: "/projects/nikoo-homes-10" },
+  { label: "Nikoo Homes 11", href: "/projects/nikoohomes11" },
+  { label: "Nikoo Homes 10", href: "/projects/nikoohomes10" },
   { label: "Nikoo Homes 9", href: NIKOO_HOMES_9_PATH },
 ];
 

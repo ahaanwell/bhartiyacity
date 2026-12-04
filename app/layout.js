@@ -38,6 +38,9 @@ export const metadata = {
   creator: SITE_NAME,
   publisher: SITE_NAME,
   referrer: "origin-when-cross-origin",
+  verification: {
+    google: "HXbNTE_EHjY9wCPGMlRhsf0TiEF_eAWobufglqWXwdI",
+  },
   robots: {
     index: true,
     follow: true,

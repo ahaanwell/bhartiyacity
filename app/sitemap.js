@@ -1,4 +1,5 @@
 import {
+  NIKOO_HOMES_11_URL,
   NIKOO_HOMES_9_URL,
   PROJECT_URL,
   SITE_URL,
@@ -13,6 +14,11 @@ export default function sitemap() {
     },
     {
       url: PROJECT_URL,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: NIKOO_HOMES_11_URL,
       changeFrequency: "monthly",
       priority: 0.9,
     },
