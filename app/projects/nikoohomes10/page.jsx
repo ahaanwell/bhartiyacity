@@ -24,13 +24,17 @@ import {
   serializeJsonLd,
 } from "@/lib/seo";
 
+const pageTitle =
+  "Bhartiya City Nikoo Homes 10 | Price, Floor Plans & Amenities";
+
 const pageDescription =
-  "Explore Nikoo Homes 10 at Bhartiya City, Thanisandra, Bengaluru. View Studio to 4.5 BHK apartment options, prices, amenities, floor plans, location details and project images.";
+  "Bhartiya City Nikoo Homes 10 in Thanisandra, North Bengaluru. Explore apartment configurations, prices starting at ₹1.45 Cr*, floor plans, amenities and project details.";
 
 export const metadata = createPageMetadata({
-  title: "Nikoo Homes 10 in Thanisandra",
+  title: pageTitle,
   description: pageDescription,
   path: PROJECT_PATH,
+  socialTitle: pageTitle,
   keywords: [
     "Nikoo Homes 10",
     "Nikoo Homes 10 price",
@@ -105,7 +109,7 @@ const projectStructuredData = {
       "@type": "WebPage",
       "@id": `${PROJECT_URL}#webpage`,
       url: PROJECT_URL,
-      name: "Nikoo Homes 10 in Thanisandra | Bhartiya City",
+      name: pageTitle,
       description: pageDescription,
       inLanguage: "en-IN",
       isPartOf: {
